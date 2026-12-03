@@ -1,0 +1,7 @@
+build/
+*.map
+*_BSS.bin
+*.o
+*.dSYM/
+__pycache__/
+.DS_Store
