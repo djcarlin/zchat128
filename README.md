@@ -19,6 +19,15 @@ mode and talks to the network through an **Ultimate II+** cartridge. Chat histor
 - Automatic reconnect (10/30/60 s) and keepalive, nickname fallback (`nick_`, `nick2`, `nick3`)
 - CTCP VERSION, TIME, CLIENTINFO, PING and ACTION
 
+## Where to chat
+
+Two Commodore channels you can join. Enter them with `/set server`, `/set port` and `/set channels`:
+
+| Channel | Server | Port |
+|---|---|---|
+| #c-64 | open.ircnet.net (IRCnet) | 6667 |
+| #c64friends | irc.libera.chat (Libera.Chat) | 6667 |
+
 ## What you need
 
 | | |
@@ -73,12 +82,12 @@ To join more channels, add `/set channels #c64friends,#c128` before `/save`.
 8 letters or digits, then start ZChat with that name next time:
 
 ```
-/set server irc.efnet.org
-/set channels #c64
-/save EFNET
+/set server open.ircnet.net
+/set channels #c-64
+/save IRCNET
 ```
 
-`ZCHAT EFNET` then loads `EFNET.CFG`, and plain `ZCHAT` still loads `ZCHAT.CFG`. `ZCHAT NEWNAME` for a
+`ZCHAT IRCNET` then loads `IRCNET.CFG`, and plain `ZCHAT` still loads `ZCHAT.CFG`. `ZCHAT NEWNAME` for a
 profile that does not exist yet starts offline with your usual nick and asks for the server and channels.
 
 You can also start straight into a session: `ZCHAT irc.libera.chat 6667 MYNICK #c64friends`.
